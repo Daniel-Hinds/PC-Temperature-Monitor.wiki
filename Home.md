@@ -21,6 +21,7 @@ The program is built using a framework called Electron. This framework allows yo
 
 The node.JS file called index.JS is responsible for almost everything - it loads the frontend, runs the backend functions and stores preferred settings.
 
+<a href="https://ibb.co/Xkfg56K"><img src="https://i.ibb.co/1JY5XBP/Capture3.png" alt="Capture3" border="0" /></a>
 ### Images
 ![Homepage](https://ibb.co/Xkfg56K)
 ![CPU Graph](https://ibb.co/J50TjyD)
