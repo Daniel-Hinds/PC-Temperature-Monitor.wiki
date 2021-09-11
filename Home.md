@@ -15,7 +15,6 @@ Welcome to the PC-Temperature-Monitor wiki!
 -Reset Settings (Useful after hardware updates)
 
 ### Coming Soon
--
 
 ### How It Works
 The program is built using a framework called Electron. This framework allows you to create a 'backend' with node.JS and a 'frontend' with HTML, CSS and Javascript - this means it is customizable to almost any extent imaginable. 
