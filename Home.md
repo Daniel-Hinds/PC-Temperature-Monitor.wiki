@@ -1,6 +1,6 @@
 Welcome to the PC-Temperature-Monitor wiki!
 
-### ## Current Features
+### Current Features
 -GPU temperatures
 -CPU temperatures
 -Ram load
