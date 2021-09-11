@@ -24,6 +24,6 @@ The node.JS file called index.JS is responsible for almost everything - it loads
 
 ### Images
 <img src="https://i.ibb.co/qR2gXWj/Capture.png" alt="Home Page"/>
-<img src="https://i.ibb.co/9sz0HVQ/Capture1.png" alt="CPU Graph"/>
+<img src="https://i.ibb.co/Lv48yhR/Capture1.png" alt="CPU Graph"/>
 <img src="https://i.ibb.co/9sz0HVQ/Capture2.png" alt="Specs Page"/>
-<img src="https://i.ibb.co/9sz0HVQ/Capture3.png" alt="Settings Page"/>
+<img src="https://i.ibb.co/1JY5XBP/Capture3.png" alt="Settings Page"/>
