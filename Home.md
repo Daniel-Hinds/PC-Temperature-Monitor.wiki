@@ -19,4 +19,10 @@ Welcome to the PC-Temperature-Monitor wiki!
 ### How It Works
 The program is built using a framework called Electron. This framework allows you to create a 'backend' with node.JS and a 'frontend' with HTML, CSS and Javascript - this means it is customizable to almost any extent imaginable. 
 
-The node.JS file called index.JS is responsible for almost everything - it loads the frontend, runs the backend functions and stores preferred settings. 
+The node.JS file called index.JS is responsible for almost everything - it loads the frontend, runs the backend functions and stores preferred settings.
+
+### Images
+![Homepage](https://ibb.co/Xkfg56K)
+![CPU Graph](https://ibb.co/J50TjyD)
+![Specs page](https://ibb.co/fQm2WGF)
+![Settings Page](https://ibb.co/Q6xHzCQ)
